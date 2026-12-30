@@ -55,13 +55,16 @@ In MATLAB, from `matlab/`: `test_zbfb` (should print the same efficiencies as th
 
 ## Status
 
+**Complete (November 2026).** All technical phases are done:
+
 - [x] Phase 0: literature review and repository set-up
 - [x] Phase 1: data collection (stand-in load from Fingrid; swap in measured LUT data if available)
 - [x] Phase 2: ZBFB model; HOMER Pro base model and optimisation (2023); simulator validated against HOMER
 - [x] Phase 3: day-ahead ML forecasting (price, load, PV)
 - [x] Phase 4: MILP model-predictive controller with ZBFB physics, compared with HOMER and rule-based control
 - [x] Phase 5: sensitivity analysis (battery size and cost, PV size, 2019 and 2022 price years)
-- [ ] Phase 6: writing and submission
+
+A paper based on this work is in preparation.
 
 ## How to reproduce the results
 
